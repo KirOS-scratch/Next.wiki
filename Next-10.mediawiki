@@ -1,0 +1,9 @@
+<- sosirsOS server 2026.3 - - ->
+==Additions==
+* Custom cursors
+* Piano app window
+==Changes==
+* Added logo to start button
+* Moved deletion to settings
+* (bug) Ended Apps support
+* Changes some app icons & names
