@@ -1,3 +1,6 @@
+==Navigation==
 [[Home|Main Page]]
+
 [[Downloads]]
+
 [[Next 10|Latest Version]]
