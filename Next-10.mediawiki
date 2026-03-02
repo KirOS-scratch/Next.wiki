@@ -1,8 +1,8 @@
-<- sosirsOS server 2026.3 - - ->
-==Additions==
-* Custom cursors
-* Piano app window
-==Changes==
+<- sosirsOS server 2026.3 - [[Next 11]] ->
+== Additions / Нововведения ==
+* Custom cursors / смена курсора
+* Piano app window / Окно пианино
+==Changes / Изменения ==
 * Added logo to start button
 * Moved deletion to settings
 * (bug) Ended Apps support
