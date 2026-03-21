@@ -1,0 +1,21 @@
+Here is the programs list for Next:
+Default Apps:
+[[KirOS Apps]]
+[[KBrowse]]
+[[Piano]] / Пианино
+[[micro:bit]] (I)
+[[sosirsOS Games]] (I)
+[[sosirsOS Auth]] (I)
+[[Explorer]] / Проводник
+[[sosirsOS VM]] (I)
+[[Terminal]] / Терминал
+
+From Apps:
+[[Dev|Next Dev]]
+[[NoEscape]]
+
+From Web:
+[mcsosirs.miraheze.org/Next_Edition MCS]
+[[KirOS Apps/Legacy|Legacy Apps]]
+
+(I) means by intergram
