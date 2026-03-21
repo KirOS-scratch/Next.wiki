@@ -16,7 +16,7 @@ From Apps:
 [[NoEscape]]
 
 From Web:
-[mcsosirs.miraheze.org/Next_Edition MCS]
+[https://mcsosirs.miraheze.org/Next_Edition MCS]
 [[KirOS Apps/Legacy|Legacy Apps]]
 
 (I) means by intergram
