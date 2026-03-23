@@ -19,4 +19,7 @@ From Web:
 [https://mcsosirs.miraheze.org/Next_Edition MCS]
 [[KirOS Apps/Legacy|Legacy Apps]]
 
+Other:
+[[ConsoleLoader]]
+
 (I) means by intergram
